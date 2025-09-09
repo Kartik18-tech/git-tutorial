@@ -1,1 +1,1 @@
-console.log(ChannelMergerNode.js);
+console.log(Version2);

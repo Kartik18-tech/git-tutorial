@@ -1,1 +1,1 @@
-console.log(config.js);c
+console.log(version2);
